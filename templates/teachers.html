@@ -1,0 +1,110 @@
+{% extends 'base.html' %}
+
+{% block title %}Our Teachers - Vidya Kunj Coaching Institute{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1 class="section-title">Our Faculty Members</h1>
+        <p class="section-subtitle">Meet our team of 15+ experienced educators dedicated to your success.</p>
+    </div>
+</section>
+
+<section class="section-padding" style="padding-top: 0;">
+    <div class="container">
+        <div class="card fade-up mb-2">
+            <div class="card-body">
+                <div class="grid-2" style="align-items: center;">
+                    <div>
+                        <img src="{{ url_for('static', filename='images/staff_group.png') }}" alt="Vidya Kunj Staff Group Photo"
+                            style="border-radius: 12px; max-height: 460px; object-fit: cover; width: 100%;">
+                    </div>
+                    <div>
+                        <h2>Our Dedicated Team</h2>
+                        <p class="mb-1">Our faculty includes experienced subject experts for Board and entrance preparation,
+                            with a strong focus on concept clarity, discipline, and continuous performance improvement.</p>
+                        <p class="mb-1">Every teacher follows a structured teaching plan with regular tests, doubt sessions,
+                            and one-to-one academic support for students.</p>
+                        <a href="{{ url_for('contact') }}" class="btn btn-primary btn-sm">Book a Counseling Call</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="teachers-grid grid-3">
+            {% for teacher in teachers %}
+            <div class="card teacher-card {% if loop.index > 6 %}hidden-teacher{% endif %}"
+                style="display: {% if loop.index > 6 %}none{% else %}block{% endif %};">
+                <div class="card-body" style="text-align: center;">
+                    <div style="width: 120px; height: 120px; background-color: #ddd; border-radius: 50%; margin: 0 auto 15px; overflow: hidden;">
+                        <img src="{{ url_for('static', filename='images/teacher' ~ ((loop.index - 1) % 4 + 1) ~ '.png') }}"
+                            alt="{{ teacher.name }}" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>{{ teacher.name }}</h3>
+                    <p><strong>{{ teacher.subject }}</strong></p>
+                    <p>{{ teacher.qual }}</p>
+
+                    <div class="teacher-bio" style="display: none; margin-top: 12px; text-align: left; font-size: 0.9rem;">
+                        <p>{{ teacher.bio }}</p>
+                    </div>
+
+                    <a href="javascript:void(0)" class="read-more-btn" style="margin-top: 12px; display: inline-block; font-weight: 600; color: var(--primary-color);">
+                        Read More <i class="fas fa-arrow-right" style="font-size: 0.8em; margin-left: 5px;"></i>
+                    </a>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        <div class="text-center" style="margin-top: 24px;">
+            <button id="showAllBtn" class="btn btn-primary" type="button">Show All Teachers</button>
+        </div>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                // Show All Teachers Logic
+                const showAllBtn = document.getElementById('showAllBtn');
+                const hiddenTeachers = document.querySelectorAll('.hidden-teacher');
+                let isExpanded = false;
+
+                if (hiddenTeachers.length === 0) {
+                    showAllBtn.style.display = 'none';
+                }
+
+                showAllBtn.addEventListener('click', function () {
+                    if (!isExpanded) {
+                        hiddenTeachers.forEach(card => {
+                            card.style.display = 'block';
+                            gsap.from(card, { opacity: 0, y: 20, duration: 0.5 });
+                        });
+                        this.textContent = 'Show Less Teachers';
+                        isExpanded = true;
+                    } else {
+                        hiddenTeachers.forEach(card => {
+                            card.style.display = 'none';
+                        });
+                        this.textContent = 'Show All Teachers';
+                        // Scroll back to top of grid smoothly
+                        document.querySelector('.teachers-grid').scrollIntoView({ behavior: 'smooth' });
+                        isExpanded = false;
+                    }
+                });
+
+                // Read More Logic
+                document.querySelectorAll('.read-more-btn').forEach(btn => {
+                    btn.addEventListener('click', function () {
+                        const bio = this.previousElementSibling; // The div.teacher-bio
+                        if (bio.style.display === 'none' || bio.style.display === '') {
+                            bio.style.display = 'block';
+                            this.innerHTML = 'Read Less <i class="fas fa-chevron-up" style="font-size: 0.8em; margin-left: 5px;"></i>';
+                        } else {
+                            bio.style.display = 'none';
+                            this.innerHTML = 'Read More <i class="fas fa-arrow-right" style="font-size: 0.8em; margin-left: 5px;"></i>';
+                        }
+                    });
+                });
+            });
+        </script>
+    </div>
+</section>
+{% endblock %}

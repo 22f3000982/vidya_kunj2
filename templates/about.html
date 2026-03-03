@@ -1,0 +1,103 @@
+{% extends 'base.html' %}
+
+{% block title %}About Us - Vidya Kunj Coaching Institute{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1 class="section-title">About Vidya Kunj</h1>
+        <p class="section-subtitle">A trusted institute committed to excellence, discipline, and student success.</p>
+    </div>
+</section>
+
+<section class="section-padding" style="padding-top: 0;">
+    <div class="container page-wrap">
+        <div class="card fade-up">
+            <div class="card-body">
+                <div class="grid-2" style="align-items: center;">
+                    <div class="hero-image-wrap">
+                        <img src="{{ url_for('static', filename='images/director.png') }}" alt="Director Vidya Sagar Yadav">
+                    </div>
+                    <div>
+                        <h2>Director's Message</h2>
+                        <p class="mb-1">"Our mission is to empower students with knowledge and character. At Vidya Kunj,
+                            we believe in unlocking the potential of every child through disciplined guidance and quality education."</p>
+                        <h4 class="mb-1">Vidya Sagar Yadav</h4>
+                        <p>Director • +91 9304961989</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-strip fade-up">
+            <div class="stat-card"><h3 class="counter" data-target="15">0</h3><p>Years of Excellence</p></div>
+            <div class="stat-card"><h3 class="counter" data-target="5000">0</h3><p>Students Mentored</p></div>
+            <div class="stat-card"><h3 class="counter" data-target="100">0</h3><p>District Toppers</p></div>
+            <div class="stat-card"><h3 class="counter" data-target="25">0</h3><p>Expert Faculty</p></div>
+        </div>
+
+        <div>
+            <div class="section-header">
+                <h2 class="section-title fade-up">Our Core Values</h2>
+            </div>
+            <div class="grid-3">
+                <div class="card text-center fade-up"><div class="card-body"><div class="icon-badge" style="margin-inline: auto;"><i class="fas fa-gavel"></i></div><h3>Discipline</h3><p>Discipline is the bridge between goals and achievement.</p></div></div>
+                <div class="card text-center fade-up"><div class="card-body"><div class="icon-badge" style="margin-inline: auto;"><i class="fas fa-lightbulb"></i></div><h3>Clarity</h3><p>Conceptual understanding over rote learning.</p></div></div>
+                <div class="card text-center fade-up"><div class="card-body"><div class="icon-badge" style="margin-inline: auto;"><i class="fas fa-heart"></i></div><h3>Empathy</h3><p>Each student learns differently; we support every journey.</p></div></div>
+            </div>
+        </div>
+
+        <div>
+            <div class="section-header">
+                <h2 class="section-title fade-up">Our Journey</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item fade-up"><div class="timeline-content"><h3>2010</h3><p>Founded with a small batch of 20 students.</p></div></div>
+                <div class="timeline-item fade-up"><div class="timeline-content"><h3>2012</h3><p>Received recognition from the Government of Bihar (Reg. No.: SMP/EDU 03-29).</p></div></div>
+                <div class="timeline-item fade-up"><div class="timeline-content"><h3>2015</h3><p>Produced our first District Topper in Class 10.</p></div></div>
+                <div class="timeline-item fade-up"><div class="timeline-content"><h3>2018</h3><p>Expanded into a larger campus with improved facilities.</p></div></div>
+                <div class="timeline-item fade-up"><div class="timeline-content"><h3>2024</h3><p>Crossed 5000+ students mentored with consistent results.</p></div></div>
+            </div>
+        </div>
+
+        <div class="card fade-up">
+            <div class="card-body">
+                <h3>Mission & Vision</h3>
+                <p>To provide affordable yet high-quality education for students from all backgrounds and foster
+                    curiosity, discipline, and critical thinking.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const counters = document.querySelectorAll('.counter');
+
+        ScrollTrigger.create({
+            trigger: ".stats-strip",
+            start: "top 85%",
+            once: true,
+            onEnter: () => {
+                counters.forEach(counter => {
+                    const target = +counter.getAttribute('data-target');
+                    const duration = 1800;
+                    const increment = target / (duration / 16);
+
+                    let current = 0;
+                    const updateCounter = () => {
+                        current += increment;
+                        if (current < target) {
+                            counter.innerText = Math.ceil(current) + "+";
+                            requestAnimationFrame(updateCounter);
+                        } else {
+                            counter.innerText = target + "+";
+                        }
+                    };
+                    updateCounter();
+                });
+            }
+        });
+    });
+</script>
+{% endblock %}

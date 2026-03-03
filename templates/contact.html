@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact Us - Vidya Kunj Coaching Institute{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1 class="section-title">Get in Touch</h1>
+        <p class="section-subtitle">Talk to our academic counselor for admissions and batch guidance.</p>
+    </div>
+</section>
+
+<section class="section-padding" style="padding-top: 0;">
+    <div class="container">
+        <div class="grid-2">
+            <div class="card fade-up">
+                <div class="card-body">
+                    <h3 class="mb-1">Contact Information</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i><span><strong>Address:</strong><br>VIDYA KUNJ<br>शांति नायक रोड, गोला पट्टी,<br>दलसिंहसराय</span></li>
+                        <li><i class="fas fa-phone"></i><span><strong>Phone:</strong><br>+91 8084745678<br>+91 7033333146</span></li>
+                        <li><i class="fas fa-user-tie"></i><span><strong>Director:</strong><br>Vidya Sagar Yadav (+91 9304961989)</span></li>
+                        <li><i class="fas fa-clock"></i><span><strong>Office Hours:</strong><br>Mon - Sat: 8:00 AM - 7:00 PM<br>Sun: Closed</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="form-shell fade-up">
+                <h3 class="mb-1">Quick Inquiry</h3>
+                <div class="form-grid">
+                    <div>
+                        <label for="name">Full Name</label>
+                        <input id="name" name="name" type="text" placeholder="Enter your name">
+                    </div>
+                    <div>
+                        <label for="phone">Phone Number</label>
+                        <input id="phone" name="phone" type="tel" placeholder="Enter your number">
+                    </div>
+                    <div>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="What do you want to know?"></textarea>
+                    </div>
+                    <button class="btn btn-primary" type="button">Submit Inquiry</button>
+                    <p class="error-text">Demo UI only — backend form handling can be connected later.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center" style="margin-top: 24px;">
+            <a href="https://maps.app.goo.gl/6HUyV59QMrcF1cNi9" target="_blank" class="btn btn-outline">
+                <i class="fas fa-map-marked-alt"></i> View on Google Maps
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}

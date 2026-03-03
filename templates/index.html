@@ -1,0 +1,294 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - Vidya Kunj Coaching Institute{% endblock %}
+
+{% block head %}{% endblock %}
+
+{% block content %}
+<section class="hero hero-bg section-padding" style="background-image: url('{{ url_for('static', filename='images/hero -bg.jpeg') }}');">
+    <div class="container">
+        <div class="hero-content fade-up">
+            <div class="hero-badge"><i class="fas fa-bolt"></i> Best Coaching for Board & Entrance</div>
+            <h1 class="hero-title">One Step Ahead This Session</h1>
+            <p class="hero-subtitle">Vidya Kunj Coaching Institute — trusted guidance for CBSE & Bihar Board with
+                focused mentoring, tests, and results.</p>
+            <div class="hero-actions">
+                <a href="{{ url_for('contact') }}" class="btn btn-primary">Join Now</a>
+                <a href="{{ url_for('courses') }}" class="btn btn-outline-light">View Courses</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding" style="padding-top: 0;">
+    <div class="container">
+        <div class="notice-strip fade-up">
+            <div>
+                <div class="notice-title">Admissions Open 2026–27</div>
+                <p>Limited seats • Scholarship test every Sunday • Free counseling for Class 8–12</p>
+            </div>
+            <div class="hero-actions">
+                <span class="badge badge-info"><i class="fas fa-calendar-check"></i> New Batch: 15 Feb</span>
+                <a href="{{ url_for('contact') }}" class="btn btn-primary btn-sm">Enroll Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="card fade-up">
+            <div class="card-body">
+                <div class="grid-2" style="align-items: center;">
+                    <div class="hero-image-wrap">
+                        <img src="{{ url_for('static', filename='images/director.png') }}" alt="Director Vidya Sagar Yadav">
+                    </div>
+                    <div>
+                        <span class="kpi"><i class="fas fa-award"></i> Govt. Recognized Institute</span>
+                        <h2 class="mb-1" style="margin-top: 16px;">About Vidya Kunj</h2>
+                        <p class="mb-1">Established in 2010, Vidya Kunj is one of the most trusted institutes for CBSE,
+                            Bihar Board, and competitive exam preparation.</p>
+                        <p class="mb-1">"Our mission is to empower students with knowledge and character through
+                            disciplined guidance and quality education."</p>
+                        <a href="{{ url_for('about') }}" class="btn btn-outline btn-sm">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding section-muted">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Why Students Choose Vidya Kunj</h2>
+            <p class="section-subtitle">Focused mentoring, disciplined learning, and measurable outcomes.</p>
+        </div>
+        <div class="feature-grid">
+            <div class="feature-card fade-up">
+                <div class="icon-badge"><i class="fas fa-user-check"></i></div>
+                <h3>Personal Mentorship</h3>
+                <p>Weekly progress tracking, one-to-one support, and parent communication.</p>
+            </div>
+            <div class="feature-card fade-up">
+                <div class="icon-badge"><i class="fas fa-clipboard-list"></i></div>
+                <h3>Structured Test System</h3>
+                <p>Chapter-wise tests and full-length mocks with actionable feedback reports.</p>
+            </div>
+            <div class="feature-card fade-up">
+                <div class="icon-badge"><i class="fas fa-book-open"></i></div>
+                <h3>Concept-First Teaching</h3>
+                <p>Strong NCERT foundation with smart exam strategy and revision loops.</p>
+            </div>
+            <div class="feature-card fade-up">
+                <div class="icon-badge"><i class="fas fa-people-group"></i></div>
+                <h3>Small Batches</h3>
+                <p>Better interaction, faster doubt solving, and more personalized attention.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Special Entrance Preparation</h2>
+        </div>
+        <div class="grid-2">
+            <div class="card fade-up">
+                <div class="card-body">
+                    <h3><i class="fas fa-stethoscope"></i> NEET & JEE</h3>
+                    <p>Comprehensive preparation for Medical and Engineering entrance exams.</p>
+                </div>
+            </div>
+            <div class="card fade-up">
+                <div class="card-body">
+                    <h3><i class="fas fa-chart-line"></i> CA, CS, CMA & CUET</h3>
+                    <p>Commerce and university entrance foundation batches with dedicated mentorship.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding section-muted">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Our Star Performers</h2>
+            <p class="section-subtitle">Celebrating high achievers across Board and competitive exams.</p>
+        </div>
+        <div class="grid-3 mb-2">
+            <div class="card fade-up text-center">
+                <div class="card-head"><h3>Rahul Kumar</h3><p>CBSE Class 12</p></div>
+                <div class="card-body">
+                    <div class="hero-image-wrap" style="max-width: 100px; margin: 0 auto 16px; border-radius: 999px;">
+                        <img src="{{ url_for('static', filename='images/topper1.png') }}" alt="Topper Rahul Kumar">
+                    </div>
+                    <h2 class="mb-1">96%</h2>
+                    <p>District Topper (Science)</p>
+                </div>
+            </div>
+            <div class="card fade-up text-center">
+                <div class="card-head"><h3>Priya Kumari</h3><p>Bihar Board Class 10</p></div>
+                <div class="card-body">
+                    <div class="hero-image-wrap" style="max-width: 100px; margin: 0 auto 16px; border-radius: 999px;">
+                        <img src="{{ url_for('static', filename='images/topper2.png') }}" alt="Topper Priya Kumari">
+                    </div>
+                    <h2 class="mb-1">94%</h2>
+                    <p>School Topper</p>
+                </div>
+            </div>
+            <div class="card fade-up text-center">
+                <div class="card-head"><h3>Amit Singh</h3><p>NEET Qualified</p></div>
+                <div class="card-body">
+                    <div class="hero-image-wrap" style="max-width: 100px; margin: 0 auto 16px; border-radius: 999px;">
+                        <img src="{{ url_for('static', filename='images/topper3.png') }}" alt="Topper Amit Singh">
+                    </div>
+                    <h2 class="mb-1">620/720</h2>
+                    <p>Admitted to PMCH</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center">
+            <a href="{{ url_for('results') }}" class="btn btn-outline">View All Results</a>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Expert Faculty</h2>
+            <p class="section-subtitle">Experienced educators across science, commerce, and board preparation.</p>
+        </div>
+        <div class="grid-4 mb-2">
+            <div class="card text-center fade-up">
+                <div class="card-body">
+                    <div style="width: 92px; height: 92px; margin: 0 auto 12px; border-radius: 999px; overflow: hidden; border: 1px solid var(--border-color);">
+                        <img src="{{ url_for('static', filename='images/teacher1.png') }}" alt="S.K. Mishra" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>S.K. Mishra</h3>
+                    <p><strong>Physics</strong></p>
+                    <p>Specialist in concept clarity and problem-solving techniques.</p>
+                    <a href="{{ url_for('teachers') }}" class="btn btn-outline btn-sm" style="margin-top: 10px;">Read More</a>
+                </div>
+            </div>
+            <div class="card text-center fade-up">
+                <div class="card-body">
+                    <div style="width: 92px; height: 92px; margin: 0 auto 12px; border-radius: 999px; overflow: hidden; border: 1px solid var(--border-color);">
+                        <img src="{{ url_for('static', filename='images/teacher2.png') }}" alt="R.K. Singh" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>R.K. Singh</h3>
+                    <p><strong>Mathematics</strong></p>
+                    <p>Focuses on speed, accuracy, and exam-oriented strategy.</p>
+                    <a href="{{ url_for('teachers') }}" class="btn btn-outline btn-sm" style="margin-top: 10px;">Read More</a>
+                </div>
+            </div>
+            <div class="card text-center fade-up">
+                <div class="card-body">
+                    <div style="width: 92px; height: 92px; margin: 0 auto 12px; border-radius: 999px; overflow: hidden; border: 1px solid var(--border-color);">
+                        <img src="{{ url_for('static', filename='images/teacher3.png') }}" alt="Anjali Verma" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Anjali Verma</h3>
+                    <p><strong>Biology</strong></p>
+                    <p>Known for clear explanations and practical retention methods.</p>
+                    <a href="{{ url_for('teachers') }}" class="btn btn-outline btn-sm" style="margin-top: 10px;">Read More</a>
+                </div>
+            </div>
+            <div class="card text-center fade-up">
+                <div class="card-body">
+                    <div style="width: 92px; height: 92px; margin: 0 auto 12px; border-radius: 999px; overflow: hidden; border: 1px solid var(--border-color);">
+                        <img src="{{ url_for('static', filename='images/teacher4.png') }}" alt="Vikram Jha" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Vikram Jha</h3>
+                    <p><strong>Chemistry</strong></p>
+                    <p>Builds strong fundamentals with revision-first classroom flow.</p>
+                    <a href="{{ url_for('teachers') }}" class="btn btn-outline btn-sm" style="margin-top: 10px;">Read More</a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center"><a href="{{ url_for('teachers') }}" class="btn btn-outline">Meet Our Team</a></div>
+    </div>
+</section>
+
+<section class="section-padding section-muted">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">What Students Say</h2>
+        </div>
+        <div class="grid-3">
+            <div class="testimonial-card fade-up">
+                <p>“The weekly tests and doubt sessions helped me improve my Physics score from 62 to 92.”</p>
+                <p><strong>Anjali Kumari</strong> • Class 12 (CBSE)</p>
+            </div>
+            <div class="testimonial-card fade-up">
+                <p>“Teachers are very supportive. Test analysis tells me exactly where to improve.”</p>
+                <p><strong>Rohit Singh</strong> • JEE Aspirant</p>
+            </div>
+            <div class="testimonial-card fade-up">
+                <p>“Small batches and regular parent meetings gave us full confidence.”</p>
+                <p><strong>Parent</strong> • Class 10 Student</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section section-padding">
+    <div class="container">
+        <div class="cta-card fade-up">
+            <div>
+                <h2>Ready to Start Your Journey?</h2>
+                <p>Talk to our academic counselor and choose the right batch for your goals.</p>
+            </div>
+            <div class="hero-actions">
+                <a href="{{ url_for('contact') }}" class="btn btn-primary">Book Counseling</a>
+                <a href="{{ url_for('courses') }}" class="btn btn-outline-light">Explore Courses</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding" id="cultural-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title fade-up">Cultural Glimpses</h2>
+        </div>
+        <div class="text-center mb-1 fade-up">
+            <button id="prevBtn" class="btn btn-outline small-btn" type="button"><i class="fas fa-chevron-left"></i></button>
+            <button id="nextBtn" class="btn btn-outline small-btn" type="button"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="cultural-scroller fade-up">
+            <div class="cultural-item"><img src="{{ url_for('static', filename='images/saraswati_puja_celebration_1769865494980.png') }}" alt="Saraswati Puja"><div class="cultural-caption">Saraswati Puja</div></div>
+            <div class="cultural-item"><img src="{{ url_for('static', filename='images/independence_day_celebration_1769865516620.png') }}" alt="Independence Day"><div class="cultural-caption">Independence Day</div></div>
+            <div class="cultural-item"><img src="{{ url_for('static', filename='images/sports_day_event_1769865539784.png') }}" alt="Sports Day"><div class="cultural-caption">Annual Sports Day</div></div>
+            <div class="cultural-item"><img src="{{ url_for('static', filename='images/prize_distribution_ceremony_1769865570589.png') }}" alt="Prize Distribution"><div class="cultural-caption">Prize Distribution</div></div>
+            <div class="cultural-item"><img src="{{ url_for('static', filename='images/saraswati_puja_celebration_1769865494980.png') }}" alt="Saraswati Puja"><div class="cultural-caption">Saraswati Puja</div></div>
+            <div class="cultural-item"><img src="{{ url_for('static', filename='images/independence_day_celebration_1769865516620.png') }}" alt="Independence Day"><div class="cultural-caption">Independence Day</div></div>
+        </div>
+        <div class="text-center" style="margin-top: 24px;">
+            <a href="{{ url_for('gallery') }}" class="btn btn-outline">View More Photos</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const scroller = document.querySelector('.cultural-scroller');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+
+        if (!scroller || !prevBtn || !nextBtn) return;
+        const scrollAmount = 320;
+
+        prevBtn.addEventListener('click', () => {
+            scroller.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+        });
+
+        nextBtn.addEventListener('click', () => {
+            scroller.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+        });
+    });
+</script>
+{% endblock %}

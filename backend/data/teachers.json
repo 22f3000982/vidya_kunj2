@@ -1,0 +1,58 @@
+[
+  {
+    "bio": "Specializes in Mechanics and Electrodynamics. Known for simplifying complex concepts using real-life examples.",
+    "image": "/media/1/sign.jpg",
+    "name": "S.K. Mishra",
+    "qual": "M.Sc. Physics, 12 Years Experience",
+    "subject": "Physics Expert"
+  },
+  {
+    "bio": "Expert in Mechanics with highly practical exam strategy sessions.",
+    "image": "/static/images/teachers/teacher2.png",
+    "name": "Ashish Mauryaaa",
+    "qual": "Data Scientist, 1 Year Experience",
+    "subject": "Physics Expert"
+  },
+  {
+    "bio": "Passionate about Botany and Zoology with diagram-first teaching methods.",
+    "image": "/static/images/teachers/teacher2.png",
+    "name": "Anjali Vermaaa",
+    "qual": "B.Sc. Botany, 8 Years Experience",
+    "subject": "Biology Faculty"
+  },
+  {
+    "bio": "Master of Organic and Inorganic Chemistry and former faculty in top coaching hubs.",
+    "image": "/static/images/teachers/teacher2.png",
+    "name": "Vikram Jha",
+    "qual": "M.Sc. Chemistry, 15 Years Experience",
+    "subject": "Chemistry Expert"
+  },
+  {
+    "bio": "Focuses on grammar, communication, and writing performance for board exams.",
+    "image": "/static/images/teachers/teacher2.png",
+    "name": "P.K. Sharma",
+    "qual": "M.A. English, 7 Years Experience",
+    "subject": "English Faculty"
+  },
+  {
+    "bio": "Brings practical IIT-driven approaches to conceptual and numerical problem solving.",
+    "image": "/static/images/teachers/teacher2.png",
+    "name": "Amit Kumar",
+    "qual": "B.Tech, 5 Years Experience",
+    "subject": "Physics Faculty"
+  },
+  {
+    "bio": "Specializes in Physical Chemistry with a methodical and high-retention teaching style.",
+    "image": "/static/images/teachers/teacher2.png",
+    "name": "Suman Gupta",
+    "qual": "M.Sc. Chemistry, 6 Years Experience",
+    "subject": "Chemistry Faculty"
+  },
+  {
+    "bio": "Builds strong mathematical foundations for junior and senior batches.",
+    "image": "/static/images/teachers/teacher2.png",
+    "name": "Rahul Roy",
+    "qual": "M.Sc. Mathematics, 9 Years Experience",
+    "subject": "Maths Faculty"
+  }
+]

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Vidya Kunj Coaching Institute{% endblock %}</title>
+    <meta name="description"
+        content="{% block description %}Quality Education for CBSE & Bihar Board Students Since 2010{% endblock %}">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    {% block head %}{% endblock %}
+</head>
+
+<body>
+    <div class="topbar">
+        <div class="container topbar-container">
+            <div class="topbar-left">
+                <span><i class="fas fa-phone"></i> <a href="tel:+918084745678">+91 8084745678</a></span>
+                <span><i class="fas fa-location-dot"></i> Dalsinghsarai, Bihar</span>
+            </div>
+            <div class="topbar-right">
+                <span class="badge badge-success"><i class="fas fa-bullhorn"></i> Admissions Open 2026–27</span>
+                <a class="btn btn-sm btn-primary" href="{{ url_for('contact') }}">Apply Now</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="{{ url_for('home') }}" class="logo">
+                <div class="logo-box">
+                    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Vidya Kunj Logo">
+                </div>
+                <span class="brand-text">Vidya Kunj</span>
+            </a>
+
+            <button class="mobile-toggle" id="mobile-toggle" type="button" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="{{ url_for('home') }}" class="nav-link {% if request.endpoint == 'home' %}active{% endif %}">Home</a></li>
+                <li><a href="{{ url_for('about') }}" class="nav-link {% if request.endpoint == 'about' %}active{% endif %}">About</a></li>
+                <li><a href="{{ url_for('courses') }}" class="nav-link {% if request.endpoint == 'courses' %}active{% endif %}">Courses</a></li>
+                <li><a href="{{ url_for('teachers') }}" class="nav-link {% if request.endpoint == 'teachers' %}active{% endif %}">Teachers</a></li>
+                <li><a href="{{ url_for('results') }}" class="nav-link {% if request.endpoint == 'results' %}active{% endif %}">Results</a></li>
+                <li><a href="{{ url_for('facilities') }}" class="nav-link {% if request.endpoint == 'facilities' %}active{% endif %}">Facilities</a></li>
+                <li><a href="{{ url_for('gallery') }}" class="nav-link {% if request.endpoint == 'gallery' %}active{% endif %}">Gallery</a></li>
+                <li><a href="{{ url_for('faq') }}" class="nav-link {% if request.endpoint == 'faq' %}active{% endif %}">FAQ</a></li>
+                <li><a href="{{ url_for('contact') }}" class="nav-link {% if request.endpoint == 'contact' %}active{% endif %}">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-widget">
+                    <h3>Vidya Kunj</h3>
+                    <p>Professional coaching for CBSE & Bihar Board with exam-focused learning paths.</p>
+                    <p>Reg. No.: SMP/EDU 03-29</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-widget">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="{{ url_for('about') }}">About Us</a></li>
+                        <li><a href="{{ url_for('courses') }}">Courses</a></li>
+                        <li><a href="{{ url_for('teachers') }}">Teachers</a></li>
+                        <li><a href="{{ url_for('results') }}">Results</a></li>
+                        <li><a href="{{ url_for('faq') }}">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="{{ url_for('static', filename='docs/board.pdf') }}" target="_blank" rel="noopener">Board Test Schedule (PDF)</a></li>
+                        <li><a href="{{ url_for('static', filename='docs/non_board.pdf') }}" target="_blank" rel="noopener">Non-Board Test Schedule (PDF)</a></li>
+                        <li><a href="{{ url_for('gallery') }}">Photo Gallery</a></li>
+                        <li><a href="{{ url_for('contact') }}">Admissions Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>शांति नायक रोड, गोला पट्टी, दलसिंहसराय</li>
+                        <li><a href="tel:+918084745678">+91 8084745678</a></li>
+                        <li><a href="tel:+917033333146">+91 7033333146</a></li>
+                        <li><a href="mailto:vidyakunjacademy@gmail.com">vidyakunjacademy@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Vidya Kunj Coaching Institute. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/918084745678" class="whatsapp-float" target="_blank" title="Chat with us">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+        const yearEl = document.getElementById('current-year');
+        if (yearEl) {
+            yearEl.textContent = new Date().getFullYear();
+        }
+
+        const toggle = document.getElementById('mobile-toggle');
+        const nav = document.getElementById('nav-menu');
+        if (toggle && nav) {
+            toggle.addEventListener('click', () => {
+                nav.classList.toggle('active');
+            });
+        }
+
+        gsap.registerPlugin(ScrollTrigger);
+        document.addEventListener('DOMContentLoaded', () => {
+            ScrollTrigger.batch('.card, .feature-card, .faq-item, .testimonial-card', {
+                onEnter: batch => gsap.to(batch, {
+                    opacity: 1,
+                    y: 0,
+                    stagger: 0.12,
+                    duration: 0.65,
+                    ease: 'power2.out'
+                }),
+                start: 'top 88%'
+            });
+
+            gsap.set('.card, .feature-card, .faq-item, .testimonial-card', { opacity: 0, y: 20 });
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.fade-up').forEach((el) => observer.observe(el));
+        });
+    </script>
+    {% block scripts %}{% endblock %}
+</body>
+
+</html>

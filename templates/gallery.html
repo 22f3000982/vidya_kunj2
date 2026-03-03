@@ -1,0 +1,99 @@
+{% extends 'base.html' %}
+
+{% block title %}Gallery - Vidya Kunj Coaching Institute{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1 class="section-title">Life at Vidya Kunj</h1>
+        <p class="section-subtitle">Glimpses of our classrooms, events, and student activities.</p>
+    </div>
+</section>
+
+<section class="section-padding" style="padding-top: 0;">
+    <div class="container">
+        <div class="gallery-grid">
+            <div class="gallery-item fade-up"><img src="{{ url_for('static', filename='images/gallery1.png') }}" alt="Classroom"></div>
+            <div class="gallery-item fade-up"><img src="{{ url_for('static', filename='images/gallery2.png') }}" alt="Test"></div>
+            <div class="gallery-item fade-up"><img src="{{ url_for('static', filename='images/gallery3.png') }}" alt="Event"></div>
+            <div class="gallery-item fade-up"><img src="{{ url_for('static', filename='images/gallery4.png') }}" alt="Prize Distribution"></div>
+            <div class="gallery-item fade-up"><img src="{{ url_for('static', filename='images/gallery5.png') }}" alt="Activities"></div>
+            <div class="gallery-item fade-up"><img src="{{ url_for('static', filename='images/gallery6.png') }}" alt="Study"></div>
+        </div>
+    </div>
+</section>
+
+<!-- Cultural Glimpses (Simple Slider) -->
+<section class="section-padding" id="cultural-section">
+    <div class="container">
+        <h2 class="text-center mb-2 fade-up">Cultural Glimpses</h2>
+
+        <!-- Navigation Buttons -->
+        <div class="text-center mb-4 fade-up">
+            <button id="prevBtn" class="btn btn-outline small-btn"><i class="fas fa-chevron-left"></i></button>
+            <button id="nextBtn" class="btn btn-outline small-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <!-- Scroller Container -->
+        <div class="cultural-scroller fade-up">
+            <!-- Item 1 -->
+            <div class="cultural-item">
+                <img src="{{ url_for('static', filename='images/saraswati_puja_celebration_1769865494980.png') }}"
+                    alt="Saraswati Puja">
+                <div class="cultural-caption">Saraswati Puja</div>
+            </div>
+            <!-- Item 2 -->
+            <div class="cultural-item">
+                <img src="{{ url_for('static', filename='images/independence_day_celebration_1769865516620.png') }}"
+                    alt="Independence Day">
+                <div class="cultural-caption">Independence Day</div>
+            </div>
+            <!-- Item 3 -->
+            <div class="cultural-item">
+                <img src="{{ url_for('static', filename='images/sports_day_event_1769865539784.png') }}"
+                    alt="Sports Day">
+                <div class="cultural-caption">Annual Sports Day</div>
+            </div>
+            <!-- Item 4 -->
+            <div class="cultural-item">
+                <img src="{{ url_for('static', filename='images/prize_distribution_ceremony_1769865570589.png') }}"
+                    alt="Prize Distribution">
+                <div class="cultural-caption">Prize Distribution</div>
+            </div>
+            <!-- Item 5 -->
+            <div class="cultural-item">
+                <img src="{{ url_for('static', filename='images/saraswati_puja_celebration_1769865494980.png') }}"
+                    alt="Saraswati Puja">
+                <div class="cultural-caption">Saraswati Puja</div>
+            </div>
+            <!-- Item 6 -->
+            <div class="cultural-item">
+                <img src="{{ url_for('static', filename='images/independence_day_celebration_1769865516620.png') }}"
+                    alt="Independence Day">
+                <div class="cultural-caption">Independence Day</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Simple Slider Script -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const scroller = document.querySelector('.cultural-scroller');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+
+        if (!scroller || !prevBtn || !nextBtn) return;
+
+        const scrollAmount = 300;
+
+        prevBtn.addEventListener('click', () => {
+            scroller.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+        });
+
+        nextBtn.addEventListener('click', () => {
+            scroller.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+        });
+    });
+</script>
+{% endblock %}

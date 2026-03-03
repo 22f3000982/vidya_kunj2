@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+
+{% block title %}FAQs - Vidya Kunj Coaching Institute{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1 class="section-title">Frequently Asked Questions</h1>
+        <p class="section-subtitle">Quick answers about admissions, batches, tests, and support.</p>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="faq-grid">
+            <div class="faq-item fade-up">
+                <h4>How can I take admission?</h4>
+                <p>Call us or visit the center. Counseling and batch selection are done the same day.</p>
+            </div>
+            <div class="faq-item fade-up">
+                <h4>Do you provide test series?</h4>
+                <p>Yes. Chapter-wise tests, unit tests, and full syllabus mocks with analysis.</p>
+            </div>
+            <div class="faq-item fade-up">
+                <h4>Which boards and exams are covered?</h4>
+                <p>CBSE, Bihar Board, NEET, JEE, CUET, and Commerce foundation courses.</p>
+            </div>
+            <div class="faq-item fade-up">
+                <h4>What are batch timings?</h4>
+                <p>Morning and evening batches are available. Contact us for the latest schedule.</p>
+            </div>
+            <div class="faq-item fade-up">
+                <h4>How do parents get updates?</h4>
+                <p>We share results and updates with parents through the WhatsApp group.</p>
+            </div>
+            <div class="faq-item fade-up">
+                <h4>Is there a trial class?</h4>
+                <p>Yes, we provide a 7-day trial class.</p>
+            </div>
+            <div class="faq-item fade-up">
+                <h4>Do you provide study material?</h4>
+                <p>Yes. Notes, practice sheets, and question banks are provided to students.</p>
+            </div>
+            <div class="faq-item fade-up">
+                <h4>Can students request extra classes?</h4>
+                <p>Yes. Extra classes can be arranged based on need and teacher availability.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-card fade-up">
+            <div>
+                <h2>Need more help?</h2>
+                <p>Talk to our academic counselor for guidance on the right course and batch.</p>
+            </div>
+            <div class="hero-actions" style="justify-content: flex-end;">
+                <a href="{{ url_for('contact') }}" class="btn btn-primary">Contact Us</a>
+                <a href="{{ url_for('courses') }}" class="btn btn-outline-light">Explore Courses</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
